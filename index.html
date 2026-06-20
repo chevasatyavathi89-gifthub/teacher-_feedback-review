@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Feedback Review System</title>
+    <link rel="stylesheet" href="{{ url_for('static',filename='style.css') }}">
+</head>
+<body>
+
+<h1>Student Feedback Form</h1>
+
+<form action="/submit" method="POST">
+
+<input type="text"
+name="name"
+placeholder="Enter Name"
+required>
+
+<textarea
+name="review"
+placeholder="Enter Feedback"
+required></textarea>
+
+<button type="submit">
+Submit Feedback
+</button>
+
+</form>
+
+</body>
+</html>
